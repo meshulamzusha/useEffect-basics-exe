@@ -1,0 +1,11 @@
+.posts-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 20px;
+}
+
+.post {
+    border: solid 2px #ee9090;
+    border-radius: 10px;
+    padding: 10px;
+}
